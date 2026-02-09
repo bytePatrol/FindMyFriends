@@ -1,0 +1,24 @@
+# Build artifacts
+.build/
+FindMyTracker.app/
+
+# macOS
+.DS_Store
+*.swp
+*~
+
+# Xcode (if ever generated)
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+
+# SPM
+Package.resolved
+
+# IDE
+.vscode/
+.idea/
+
+# Development docs (contains personal examples)
+Project-Description.md
