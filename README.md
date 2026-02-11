@@ -27,7 +27,7 @@ Apple's Find My app can track shared friend and family locations, but no existin
 - **Retained messages** — location data persists across Home Assistant restarts
 
 ### AI-Enhanced Location (Optional)
-When Find My shows only a **neighborhood name** (e.g., "Northwest Anaheim, Fullerton, CA") instead of a street address, Nominatim geocoding can be off by 1000+ meters. The optional AI vision feature:
+When Find My shows only a **neighborhood name** (e.g., "Northwest Los Angelas, Los Angelas, CA") instead of a street address, Nominatim geocoding can be off by 1000+ meters. The optional AI vision feature:
 
 - **Captures a screenshot** of the Find My map window
 - **Sends it to the Anthropic API** where the AI reads visible street names and the pin position
@@ -170,7 +170,7 @@ attributes:
   longitude: -117.5664
   gps_accuracy: 50
   source_type: gps
-  address: "1436 S Lombard Dr, Fullerton, CA 92832"
+  address: "251 E 6th St, Los Angeles, CA 90014"
   location_label: "Home"
   time_ago: "1 minute ago"
   friendly_name: "FindMy John"
